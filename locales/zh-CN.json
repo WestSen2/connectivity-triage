@@ -1,0 +1,16 @@
+{
+  "displayName": "网络连接分诊",
+  "shortDescription": "使用只读诊断定位 macOS 网络故障",
+  "longDescription": "通过分层、以证据为依据的工作流分诊 macOS 网络问题。使用有明确边界的只读命令和清晰的安全限制，区分本地接口、DNS、路由与远程服务故障。",
+  "developerName": "Seth Hobson；由 WestSen2 移植到 Kimi",
+  "tryPrompts": [
+    "在不更改网络设置的情况下，诊断这台 Mac 无法访问某个服务的原因。",
+    "使用有界、只读的检查，分诊这个 DNS 或网络连接故障。"
+  ],
+  "skillOverrides": {
+    "connectivity-triage": {
+      "displayName": "网络连接分诊",
+      "description": "使用只读诊断定位 macOS 网络故障"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "connectivity-triage",
+  "version": "0.1.0",
+  "description": "Diagnose macOS network connectivity through bounded, non-destructive checks of local link, DNS, upstream path, and remote application behavior.",
+  "keywords": [
+    "macOS",
+    "network diagnostics",
+    "DNS",
+    "connectivity",
+    "traceroute"
+  ],
+  "author": "Seth Hobson; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Connectivity Triage",
+    "shortDescription": "Isolate macOS network faults with read-only diagnostics",
+    "longDescription": "Triage network problems on macOS using a layered, evidence-driven workflow. Separate local interface, DNS, route, and remote service failures with bounded read-only commands and clear safety limits.",
+    "developerName": "Seth Hobson; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/wshobson/agents/tree/main/plugins/incident-response/skills/connectivity-triage",
+    "iconUrl": "",
+    "category": "SYSTEM",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Diagnose why this Mac cannot reach a service without changing network settings.",
+      "Triage this DNS or connectivity failure using bounded read-only checks."
+    ],
+    "skillOverrides": {
+      "connectivity-triage": {
+        "displayName": "Connectivity Triage",
+        "description": "Isolate macOS network faults with read-only diagnostics"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
